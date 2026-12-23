@@ -1,0 +1,39 @@
+➤ YN0000: · Yarn 4.19.0
+➤ YN0000: ┌ Resolution step
+➤ YN0000: └ Completed in 0s 410ms
+➤ YN0000: ┌ Post-resolution validation
+➤ YN0060: │ @capacitor/core is listed by your project with version 8.4.2 (pc73ef1), which doesn't satisfy what @capacitor/ios and other dependencies request (^8.5.0).
+➤ YN0060: │ react is listed by your project with version 19.3.0 (pfeaecd), which doesn't satisfy what @react-spring/zdog (via react-spring) and other dependencies request (but they have non-overlapping ranges!).
+➤ YN0060: │ react-dom is listed by your project with version 19.3.0 (p145d5f), which doesn't satisfy what @react-spring/zdog (via react-spring) and other dependencies request (but they have non-overlapping ranges!).
+➤ YN0002: │ @actual-app/ci-actions@workspace:packages/ci-actions doesn't provide vite (p686484), requested by vitest.
+➤ YN0002: │ @actual-app/components@workspace:packages/component-library [dc3cf] doesn't provide @babel/core (p50edc6), requested by @rolldown/plugin-babel and other dependencies.
+➤ YN0002: │ @actual-app/components@workspace:packages/component-library [dc3cf] doesn't provide @testing-library/dom (pf4b1d9), requested by @testing-library/react.
+➤ YN0002: │ @actual-app/components@workspace:packages/component-library [dc3cf] doesn't provide rolldown (p0388dc), requested by @rolldown/plugin-babel.
+➤ YN0002: │ @actual-app/components@workspace:packages/component-library [dc3cf] doesn't provide typescript (p0be690), requested by @storybook/react-vite.
+➤ YN0002: │ @actual-app/components@workspace:packages/component-library doesn't provide @babel/core (p41f118), requested by @rolldown/plugin-babel and other dependencies.
+➤ YN0002: │ @actual-app/components@workspace:packages/component-library doesn't provide @testing-library/dom (pfa5575), requested by @testing-library/react.
+➤ YN0002: │ @actual-app/components@workspace:packages/component-library doesn't provide rolldown (pb86c65), requested by @rolldown/plugin-babel.
+➤ YN0002: │ @actual-app/components@workspace:packages/component-library doesn't provide typescript (p9a9955), requested by @storybook/react-vite.
+➤ YN0002: │ @actual-app/web@workspace:packages/desktop-client doesn't provide react-is (p874ff5), requested by recharts.
+➤ YN0002: │ actual@workspace:. doesn't provide vite (pe55402), requested by vitest.
+➤ YN0002: │ desktop-electron@workspace:packages/desktop-electron doesn't provide vite (pe1a8c7), requested by vitest.
+➤ YN0002: │ eslint-plugin-actual@workspace:packages/eslint-plugin-actual doesn't provide eslint (pc54032), requested by eslint-vitest-rule-tester.
+➤ YN0002: │ eslint-plugin-actual@workspace:packages/eslint-plugin-actual doesn't provide vite (pa6e5d0), requested by vitest.
+➤ YN0086: │ Some peer dependencies are incorrectly met by your project; run yarn explain peer-requirements <hash> for details, where <hash> is the six-letter p-prefixed code.
+➤ YN0086: │ Some peer dependencies are incorrectly met by dependencies; run yarn explain peer-requirements for details.
+➤ YN0000: └ Completed
+➤ YN0000: ┌ Fetch step
+➤ YN0013: │ 2459 packages were added to the project (+ 336.06 MiB).
+➤ YN0000: └ Completed in 40s 975ms
+➤ YN0000: ┌ Link step
+➤ YN0004: │ @parcel/watcher@npm:2.5.1 lists build scripts, but all build scripts have been disabled.
+➤ YN0004: │ @swc/core@npm:1.16.22 [94676] lists build scripts, but all build scripts have been disabled.
+➤ YN0005: │ better-sqlite3@npm:13.0.3 lists build scripts, but its build has been explicitly disabled through configuration.
+➤ YN0004: │ core-js@npm:3.46.0 lists build scripts, but all build scripts have been disabled.
+➤ YN0007: │ actual@workspace:. must be built because it never has been before or the last one failed
+➤ YN0007: │ argon2@npm:0.45.1 must be built because it never has been before or the last one failed
+➤ YN0007: │ bcrypt@npm:6.0.0 must be built because it never has been before or the last one failed
+➤ YN0007: │ esbuild@npm:0.28.1 must be built because it never has been before or the last one failed
+➤ YN0007: │ sharp@npm:0.32.6 must be built because it never has been before or the last one failed
+➤ YN0000: └ Completed in 3m 49s
+➤ YN0000: · Done with warnings in 4m 30s
