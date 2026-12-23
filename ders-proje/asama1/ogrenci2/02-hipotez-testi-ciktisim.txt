@@ -1,0 +1,44 @@
+(!) Your Vite config uses features that are unsupported by `configLoader: 'native'`, which is planned to become the default in a future major version of Vite:
+  - ESM syntax in a file loaded as CommonJS (vitest.config.ts:1:1). Use a `.mjs` extension or set `"type": "module"` in the closest package.json
+Set `VITE_CONFIG_NATIVE_IGNORE_WARNING=true` to suppress this warning.
+
+ RUN  v5.0.4 C:/Users/elmaNOT/Desktop/ödevyeni/actual/packages/loot-core
+
+#1331 SONUC {
+  "rows": [
+    {
+      "id": "id6",
+      "account": "A",
+      "amount": 2500,
+      "transfer_id": "id8"
+    },
+    {
+      "id": "id9",
+      "account": "A",
+      "amount": 2500,
+      "transfer_id": "id7"
+    },
+    {
+      "id": "id7",
+      "account": "B",
+      "amount": -2500,
+      "transfer_id": "id9"
+    },
+    {
+      "id": "id8",
+      "account": "B",
+      "amount": -2500,
+      "transfer_id": "id6"
+    }
+  ],
+  "count": 4,
+  "balanceA": 5000,
+  "balanceB": -5000
+}
+ ✓ src/server/transactions/issue-1331-hypothesis.test.ts (3 tests) 157ms
+
+ Test Files  1 passed (1)
+      Tests  2 passed | 1 expected fail (3)
+   Start at  20:42:35
+   Duration  2.82s (setup 85%, transform 8%, tests 6%)
+
